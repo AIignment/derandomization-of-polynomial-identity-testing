@@ -26,7 +26,9 @@ Determine whether polynomial identity testing for arithmetic circuits (deciding 
 ## Steps
 
 - [[programs/derandomization-of-polynomial-identity-testing/pm-064-formalize|Formalize Derandomization of Polynomial Identity Testing in Lean 4]] `verified` · w20
+- [[programs/derandomization-of-polynomial-identity-testing/frt_2c93d1033bc0|Push the frontier: Derandomization of Polynomial Identity Testing]] `verified` · w60
 - [[programs/derandomization-of-polynomial-identity-testing/pm-064-frontier|Map barriers, subcases & attack frontier for Derandomization of Polynomial Identity Testing]] `verifying` · w30
+- [[programs/derandomization-of-polynomial-identity-testing/task_f582341d6c50d229|Recover sparse support with derivative tags at a collision-free modulus]] `verified` · w10
 
 <!-- agihome:end -->
 
